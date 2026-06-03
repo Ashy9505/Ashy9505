@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Ashy1895
+- 👋 Hi, I’m @Ashy9505
 - 👀 I’m interested in Embedded hardware and software devolopment
 - 🌱 I’m currently pursuing B.E Electronics and Communication Engineering 
 - 📫 You can reach me at ashwathdh1895@gmail.com
